@@ -48,6 +48,11 @@ There are following kinds of entities in Machineer:
 > > * If a schema method is called for an instance that is found to be of another schema, it
 > >   should immediately error without touching anything.
 
+* Schema opt.
+
+> Schema could be invoked with arbitrary keyword parameters. In particular these surely are
+> id.project of the instance in subject, but there may be anything else therein.
+
 * Resources.
 
 > A resource describes a specific separate technical element. It is again a collection of methods,
@@ -64,6 +69,12 @@ There are following kinds of entities in Machineer:
 > >   status.
 > > * A resource should reside on a single host completely. No knowledge of other hosts should be
 > >   assumed.
+
+* Resource opt.
+
+> A resource inherently has a lot of low-level controls. All of these should be either defaulted
+> or implicitly derived from id.project passed down. So, the only options required are the id and
+> the project of an instance.
 
 * Resource methods.
 
