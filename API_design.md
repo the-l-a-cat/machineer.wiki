@@ -43,15 +43,24 @@ System information:
 -------------------
 
 * /api/info/version
+
 > A meaningful information about the machineer installation.
+
 * /api/info/test
+
 > An echo of whatever JSON was delivered in the POST, parsed on the server and JSON packed back.
+
 * /api/info/schemata
+
 > A list of available schemata names.
+
 * /api/info/schema/\<schema\>
+
 > Schema methods.
+
 * /api/info/schema/\<schema\>/\<method\>
-> A method's description, in particular:
+
+> A method's description, in particular: 
 > > * opt for the method itself.
 > > * opt for every resource it would peruse, with default values specified where present, or a
 > >   "derivable" mark set when the opt is derived by the method dynamically from id.project string.
@@ -61,18 +70,26 @@ Read-only registry queries:
 ---------------------------
 
 * /api/registry/projects
+
 > A list of available projects.
+
 * /api/registry/project/\<project\>
+
 > A list of instances in a particular project.
+
 * /api/registry/instance/status/\<instance\>
+
 > Complete status for a particular instance.
+
 * /api/registry/instance/state/\<instance\>
+
 > The state of an instance: either non-existent, locked or something else.
 
 Method calls:
 -------------
 
 * /api/call/<schema>/<method>
+
 > If a method is called for an instance of another schema, it should fail right out. It's the
 > responsibility of the schema method wrapper.
 
