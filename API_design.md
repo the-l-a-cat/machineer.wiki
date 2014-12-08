@@ -54,11 +54,11 @@ System information:
 
 > A list of available schemata names.
 
-* /api/info/schema/\<schema\>
+* /api/info/schema/\<*schema*\>
 
 > Schema methods.
 
-* /api/info/schema/\<schema\>/\<method\>
+* /api/info/schema/\<*schema*\>/\<*method*\>
 
 > A method's description, in particular: 
 > > * opt for the method itself.
@@ -73,22 +73,22 @@ Read-only registry queries:
 
 > A list of available projects.
 
-* /api/registry/project/\<project\>
+* /api/registry/project/\<*project*\>
 
 > A list of instances in a particular project.
 
-* /api/registry/instance/status/\<instance\>
+* /api/registry/instance/status/\<*instance*\>
 
 > Complete status for a particular instance.
 
-* /api/registry/instance/state/\<instance\>
+* /api/registry/instance/state/\<*instance*\>
 
 > The state of an instance: either non-existent, locked or something else.
 
 Method calls:
 -------------
 
-* /api/call/\<schema\>/\<method\>
+* /api/call/\<*schema*\>/\<*method*\>
 
 > If a method is called for an instance of another schema, it should fail right out. It's the
 > responsibility of the schema method wrapper.
