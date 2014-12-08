@@ -88,7 +88,7 @@ Read-only registry queries:
 Method calls:
 -------------
 
-* /api/call/<schema>/<method>
+* /api/call/\<schema\>/\<method\>
 
 > If a method is called for an instance of another schema, it should fail right out. It's the
 > responsibility of the schema method wrapper.
