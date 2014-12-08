@@ -3,7 +3,9 @@ Abstract.
 =========
 
 There are following kinds of entities in Machineer:
+
 * Instances.
+
 > The abstract entities that may be created by Machineer in arbitrarily vast quantities at the
 > operator's whim. You may think of it as mass production. An instance is constructed according to
 > a *schema* and identified by id.project literal.
@@ -12,18 +14,26 @@ There are following kinds of entities in Machineer:
 > >   the registry.
 > > * Active. That's when the record says so. There may be various particular wordings for that.
 > > * Locked. That's set in the record when the instance is being acted upon by a *schema method*.
+
 * Projects.
+
 > These are simply administrative groups or namespaces for instances.
+
 * Registry.
+
 > The registry is currently a Redis-based system that caches all information there is ever to know
 > about anything in a machineer installation, and also serves as an authoritative source on what
 > the state should be, say, what instances are to exist at the moment.
+
 * Schemata.
+
 > A schema is a pack of "blueprints" that describes an instance in terms of a composition of
 > *resources*. It explains exactly how one creates and manipulates instances of a particular type.
 > You may think of schema as an essence of the type of an instance. On the more concrete side, a
 > schema is a *collection of methods*.
+
 * Schema methods.
+
 > A method is analogous to an assembly line that either creates a new unit or manipulates an
 > existing one. First, it defines the *resources* it would need, then calls *their methods*,
 > sequentially. 
@@ -37,7 +47,9 @@ There are following kinds of entities in Machineer:
 > >   successfully or not.
 > > * If a schema method is called for an instance that is found to be of another schema, it
 > >   should immediately error without touching anything.
+
 * Resources.
+
 > A resource describes a specific separate technical element. It is again a collection of methods,
 > much like a schema, but contains very specific instructions, generalizing the particular
 > commands needed to perform a low-level operation to an easier and more general interface, so
@@ -52,7 +64,9 @@ There are following kinds of entities in Machineer:
 > >   status.
 > > * A resource should reside on a single host completely. No knowledge of other hosts should be
 > >   assumed.
+
 * Resource methods.
+
 > A resource method contains code that may be run immediately on a given host. The code should be
 > surrounded by various decoration that includes, in particular:
 > > * State checks that should make sure something in fact changed after the application of the
