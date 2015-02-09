@@ -77,15 +77,15 @@ Read-only registry queries:
 
 > A list of instances in a particular project.
 
-* /api/registry/projects/\<*project*\>/instance/\<*instance*\>/status
+* /api/registry/projects/\<*project*\>/\<*instance*\>/status
 
 > Complete status for a particular instance.
 
-* /api/registry/projects/\<*project*\>/instance/\<*instance*\>/brief
+* /api/registry/projects/\<*project*\>/\<*instance*\>/brief
 
 > Last known status for a particular instance.
 
-* /api/registry/projects/\<*project*\>/instance/\<*instance*\>/state
+* /api/registry/projects/\<*project*\>/\<*instance*\>/state
 
 > The state of an instance: either non-existent, locked or something else.
 
