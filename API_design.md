@@ -77,6 +77,10 @@ Read-only registry queries:
 
 > A list of instances in a particular project.
 
+* /api/registry/projects/\<*project*\>/\<*instance*\>
+
+> Initial configuration for a particular instance.
+
 * /api/registry/projects/\<*project*\>/\<*instance*\>/status
 
 > Complete status for a particular instance.
