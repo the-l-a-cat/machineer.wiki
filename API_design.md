@@ -46,7 +46,7 @@ System information:
 
 > A meaningful information about the machineer installation.
 
-* /api/info/test
+* /api/info/echo
 
 > An echo of whatever JSON was delivered in the POST, parsed on the server and JSON packed back.
 
