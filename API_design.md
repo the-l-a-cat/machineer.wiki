@@ -77,7 +77,7 @@ Read-only registry queries:
 
 > A list of instances in a particular project.
 
-* /api/registry/projects/\<*project*\>/default
+* /api/registry/projects/\<*project*\>/new
 
 > An example unique blueprint for a given project, all required values filled.
 
