@@ -77,15 +77,23 @@ Read-only registry queries:
 
 > A list of instances in a particular project.
 
-* /api/registry/projects/\<*project*\>/\<*instance*\>
+* /api/registry/projects/\<*project*\>/default
+
+> An example unique blueprint for a given project, all required values filled.
+
+* /api/registry/projects/\<*project*\>/instance/\<*instance*\>
+
+> List of available registry entries for the instance.
+
+* /api/registry/projects/\<*project*\>/instance/\<*instance*\>/opt
 
 > Initial configuration for a particular instance.
 
-* /api/registry/projects/\<*project*\>/\<*instance*\>/status
+* /api/registry/projects/\<*project*\>/instance/\<*instance*\>/status
 
 > Complete status for a particular instance.
 
-* /api/registry/projects/\<*project*\>/\<*instance*\>/brief
+* /api/registry/projects/\<*project*\>/instance/\<*instance*\>/brief
 
 > Last known status for a particular instance.
 
