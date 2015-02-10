@@ -97,7 +97,7 @@ Read-only registry queries:
 
 > Last known status for a particular instance.
 
-* /api/registry/projects/\<*project*\>/\<*instance*\>/state
+* /api/registry/projects/\<*project*\>/instance\<*instance*\>/state
 
 > The state of an instance: either non-existent, locked or something else.
 
